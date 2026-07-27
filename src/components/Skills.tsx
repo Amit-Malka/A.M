@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion, Variants } from 'framer-motion';
-import { Brain, Code } from 'lucide-react';
+import { Brain, Code, Users } from 'lucide-react';
 import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion';
 
 const Skills: React.FC = () => {
@@ -35,7 +35,20 @@ const Skills: React.FC = () => {
         { name: 'Claude Code', icon: '🤖' },
         { name: 'React', icon: '⚛️' },
         { name: 'Git', icon: '🔗' },
-        { name: 'Prompt Engineering', icon: '💭' }
+        { name: 'Prompt Engineering', icon: '💭' },
+        { name: 'Vector Databases', icon: '🗄️' }
+      ]
+    },
+    {
+      title: 'Professional Skills',
+      icon: <Users size={20} />,
+      skills: [
+        { name: 'Team Collaboration', icon: '🤝' },
+        { name: 'Problem Solving', icon: '🧩' },
+        { name: 'Fast Learning', icon: '🚀' },
+        { name: 'Adaptability', icon: '🔄' },
+        { name: 'Leadership', icon: '👑' },
+        { name: 'Communication', icon: '💬' }
       ]
     }
   ];
@@ -70,11 +83,11 @@ const Skills: React.FC = () => {
         <motion.div className="mb-12" {...riseIn}>
           <h2 className="font-display text-4xl lg:text-5xl text-ink mb-4">Skills & Technologies</h2>
           <p className="text-lg text-muted max-w-2xl">
-            Tools and technologies I use to build AI systems
+            Expertise across AI, development tools, and professional competencies
           </p>
         </motion.div>
 
-        <div className="grid lg:grid-cols-2 gap-10">
+        <div className="grid lg:grid-cols-3 gap-10">
           {skillCategories.map((category, categoryIndex) => (
             <motion.div
               key={category.title}

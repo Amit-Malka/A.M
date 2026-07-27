@@ -5,6 +5,25 @@ import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion';
 const About: React.FC = () => {
   const prefersReducedMotion = usePrefersReducedMotion();
 
+  const strengths = [
+    {
+      title: 'AI Development',
+      description: 'Specialized in LLMs, RAG systems, and intelligent agent development'
+    },
+    {
+      title: 'Data Analysis',
+      description: 'Strong foundation in statistical analysis and computational biology'
+    },
+    {
+      title: 'Problem Solver',
+      description: 'Combines technical proficiency with natural curiosity'
+    },
+    {
+      title: 'Team Collaboration',
+      description: 'Experienced in cross-functional teams and collaborative problem-solving'
+    }
+  ];
+
   const riseIn = {
     initial: prefersReducedMotion ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 },
     whileInView: { opacity: 1, y: 0 },
@@ -14,20 +33,39 @@ const About: React.FC = () => {
 
   return (
     <section id="about" className="relative scroll-mt-24 bg-bg py-20">
-      <div className="mx-auto max-w-3xl px-6">
+      <div className="mx-auto max-w-6xl px-6">
         <motion.h2 className="font-display text-4xl lg:text-5xl text-ink mb-12" {...riseIn}>
           About Me
         </motion.h2>
-        <motion.div className="space-y-6" {...riseIn}>
-          <p className="text-xl text-ink leading-relaxed">
-            I started in biotechnology and data analysis, working with high-dimensional biological data.
-            That foundation led into AI — building systems that turn complex information into clear answers.
-          </p>
-          <p className="text-lg text-muted leading-relaxed">
-            I focus on LLMs, RAG systems, and AI agents. Recently I took 2nd place at the Soroka Hospital
-            hackathon with ResiPlanAI, an AI-powered residency planning platform.
-          </p>
-        </motion.div>
+
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+          <motion.div className="space-y-6" {...riseIn}>
+            <p className="text-xl text-ink leading-relaxed">
+              A natural curiosity drives me to dive deep into complex systems.
+              My journey started in biotechnology and data analysis, where I learned to find meaning within the 'noise' of high-dimensional biological data.
+              This passion for data evolved into a deep focus on Artificial Intelligence.
+              Today, as an AI Developer, I build the tools that help us make sense of our world.
+            </p>
+            <p className="text-lg text-muted leading-relaxed">
+              My expertise is in advanced AI, with a focus on LLMs and RAG systems.
+              I enjoy designing sophisticated solutions: multi-modal systems that understand text, tables, and charts, and hybrid retrieval that combines vector search (ChromaDB) with graph databases (Neo4j).
+            </p>
+            <p className="text-lg text-muted leading-relaxed">
+              <span className="text-ink font-medium"><span aria-hidden="true">🏆</span> Recently, I secured 2nd place at the Soroka Hospital hackathon with ResiPlanAI</span>
+              {' '}
+              - an AI-powered residency planning platform that revolutionizes medical training schedules.
+            </p>
+          </motion.div>
+
+          <motion.ul className="border-t border-line divide-y divide-line" {...riseIn}>
+            {strengths.map((strength) => (
+              <li key={strength.title} className="py-6">
+                <h3 className="font-display text-xl text-ink mb-2">{strength.title}</h3>
+                <p className="text-muted leading-relaxed">{strength.description}</p>
+              </li>
+            ))}
+          </motion.ul>
+        </div>
       </div>
     </section>
   );

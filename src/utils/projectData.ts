@@ -15,14 +15,15 @@ export const projectsData: Project[] = [
     id: 'resiplanai',
     title: 'ResiPlanAI - 2nd Place Soroka Hospital Hackathon',
     description:
-      'AI-powered residency planning platform. 2nd place at the Soroka Hospital hackathon.',
+      'AI-powered residency planning platform that revolutionizes medical training schedules. Awarded 2nd place at the Soroka Hospital hackathon for innovative healthcare technology.',
     category: 'AI/ML',
     icon: 'Award',
     technologies: ['Python', 'AI/ML', 'Healthcare Tech', 'Optimization Algorithms', 'Data Analysis'],
     highlights: [
-      '2nd Place – Soroka Hospital Hackathon',
+      '2nd Place - Soroka Hospital Hackathon',
       'AI-driven schedule optimization',
       'Healthcare workflow automation',
+      'Real-world medical application'
     ],
     github: 'https://github.com/Amit-Malka/ResiPlanAI',
   },
@@ -30,15 +31,15 @@ export const projectsData: Project[] = [
     id: 'financial-rag',
     title: 'Financial RAG System',
     description:
-      'Hybrid RAG agent for SEC 10Q financial document analysis using vector and graph retrieval.',
+      'Advanced hybrid RAG agent for SEC 10Q financial document analysis combining vector and graph retrieval architectures.',
     category: 'AI/ML',
     icon: 'Brain',
     technologies: ['Python', 'LlamaIndex', 'ChromaDB', 'Neo4j', 'Gradio', 'RAG Systems'],
     highlights: [
-      'Multi-modal document pipeline',
+      'Multi-modal pipeline processing',
       'Hybrid vector + graph retrieval',
       'Interactive Gradio interface',
-      'Real-time query controls',
+      'Real-time optimization controls'
     ],
     github: 'https://github.com/Amit-Malka/Financial-Hybrid-RAG-System',
   },
@@ -46,7 +47,7 @@ export const projectsData: Project[] = [
     id: 'genomic-pipeline',
     title: 'Genomic Data Analysis Pipeline',
     description:
-      'Single-cell RNA sequencing analysis pipeline with custom normalization and clustering.',
+      'Comprehensive single-cell RNA sequencing analysis system with custom algorithms for high-dimensional biological data.',
     category: 'Data Science',
     icon: 'BarChart3',
     technologies: ['R', 'Bioinformatics', 'Statistical Analysis', 'Data Visualization', 'ggplot2', 'Seurat'],
@@ -54,7 +55,7 @@ export const projectsData: Project[] = [
       'End-to-end data pipeline',
       'Custom normalization algorithms',
       'Advanced clustering techniques',
-      'Reproducible research workflow',
+      'Comprehensive documentation'
     ],
     github: 'https://github.com/Amit-Malka/BSc-research-project',
   },
@@ -62,7 +63,7 @@ export const projectsData: Project[] = [
     id: 'cortex',
     title: 'Cortex - Intelligent Drive Management & Analytics',
     description:
-      'Full-stack drive management app with Google Drive sync, AI metadata queries, and analytics dashboards.',
+      'A full-stack application for cloud storage: bi-directional Google Drive sync, an AI conversational interface for metadata queries, and an analytics dashboard with interactive visualizations.',
     category: 'Full Stack',
     icon: 'Database',
     technologies: ['Vue 3', 'TypeScript', 'Node.js', 'PostgreSQL', 'Prisma', 'OpenAI API', 'Google Drive API', 'Tailwind CSS'],
@@ -70,7 +71,7 @@ export const projectsData: Project[] = [
       'Bi-directional G-Drive sync',
       'AI-powered metadata queries',
       'Interactive analytics dashboard',
-      'PostgreSQL + Prisma backend',
+      'OpenAI API integration'
     ],
     github: 'https://github.com/Amit-Malka/Cortex',
   },
