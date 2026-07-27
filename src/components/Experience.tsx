@@ -21,6 +21,23 @@ const Experience: React.FC = () => {
     links?: Array<{ label: string; url: string }>;
   }> = [
     {
+      type: 'work',
+      title: 'AI Builder',
+      company: 'DIT Technologies',
+      period: '8/2026 – Present',
+      location: 'Israel',
+      description:
+        'Joining DIT Technologies, an engineering and technology consulting firm specializing in smart infrastructure and critical systems. Building AI solutions that support complex, high-stakes technical environments.',
+      highlights: [
+        'Applied AI',
+        'LLM Integration',
+        'Intelligent Systems',
+      ],
+      links: [
+        { label: 'Company Site', url: 'https://dit.co.il/' }
+      ]
+    },
+    {
       type: 'education',
       title: 'MiluimAI - AI for Developers',
       company: 'TechTroop',
