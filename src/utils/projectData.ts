@@ -13,7 +13,7 @@ export interface Project {
 export const projectsData: Project[] = [
   {
     id: 'resiplanai',
-    title: 'ResiPlanAI - 🏆 2nd Place Soroka Hospital Hackathon',
+    title: 'ResiPlanAI - 2nd Place Soroka Hospital Hackathon',
     description:
       'AI-powered residency planning platform. 2nd place at the Soroka Hospital hackathon.',
     category: 'AI/ML',

@@ -122,7 +122,7 @@ const Experience: React.FC = () => {
         <motion.div className="mb-12" {...riseIn}>
           <h2 className="font-display text-4xl lg:text-5xl text-ink mb-4">Experience & Education</h2>
           <p className="text-lg text-muted max-w-2xl">
-            My journey through AI development, research, and professional experience
+            My path through AI development, training, and education
           </p>
         </motion.div>
 
