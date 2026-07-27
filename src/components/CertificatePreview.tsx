@@ -24,6 +24,7 @@ const CertificatePreview: React.FC<CertificatePreviewProps> = ({
         {label}
       </a>
       <span
+        aria-hidden="true"
         className="pointer-events-none absolute bottom-full left-0 z-20 mb-2 hidden w-[240px] overflow-hidden rounded-md border border-line bg-surface shadow-md group-hover:block group-focus-within:block [@media(hover:none)]:hidden"
       >
         <img

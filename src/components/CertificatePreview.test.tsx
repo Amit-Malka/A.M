@@ -21,7 +21,7 @@ test('includes preview image for hover card', () => {
       previewSrc="/certificates/miluimai-techtroop-preview.webp"
     />
   );
-  expect(screen.getByRole('img', { name: /certificate preview/i })).toHaveAttribute(
+  expect(screen.getByRole('img', { name: /certificate preview/i, hidden: true })).toHaveAttribute(
     'src',
     '/certificates/miluimai-techtroop-preview.webp'
   );
