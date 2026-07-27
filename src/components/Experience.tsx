@@ -106,20 +106,6 @@ const Experience: React.FC = () => {
         'Advanced Python Programming',
         'Bioinformatics Tools'
       ]
-    },
-    {
-      type: 'work',
-      title: 'Lab Technician & Shift Manager',
-      company: 'MyHeritage',
-      period: '5/2020 – 10/2021',
-      location: 'Israel',
-      description: 'Collaborated on MVP deployment of critical laboratory infrastructure and optimized throughput by identifying bottlenecks.',
-      highlights: [
-        'Laboratory infrastructure deployment',
-        'Workflow optimization',
-        'Cross-functional team leadership',
-        'Scale-up operations management'
-      ]
     }
   ];
 
