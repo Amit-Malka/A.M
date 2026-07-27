@@ -210,7 +210,7 @@ const Contact: React.FC = () => {
             <div>
               <h3 className="font-display text-2xl text-ink mb-3">Let's Connect</h3>
               <p className="text-muted leading-relaxed">
-                Happy to connect about AI development, data systems, or opportunities where thoughtful engineering matters.
+                LinkedIn and GitHub are the best ways to reach me, or send a message below.
               </p>
             </div>
 

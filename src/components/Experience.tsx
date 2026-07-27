@@ -27,7 +27,7 @@ const Experience: React.FC = () => {
       period: '8/2026 – Present',
       location: 'Israel',
       description:
-        'Joining DIT Technologies, an engineering and technology consulting firm specializing in smart infrastructure and critical systems. Building AI solutions that support complex, high-stakes technical environments.',
+        'Building AI solutions at DIT Technologies, an engineering firm focused on smart infrastructure and critical systems.',
       highlights: [
         'Applied AI',
         'LLM Integration',
@@ -43,13 +43,13 @@ const Experience: React.FC = () => {
       company: 'TechTroop',
       period: '5/2026 – 7/2026',
       location: 'Israel',
-      description: 'Practical training for developers in the AI era: AI-Native development workflows, working effectively with language models, and building LLM-based systems. Covers RAG systems connected to real data sources, agent and automation development, and modern AI system architecture, culminating in an LLM-based final project.',
+      description:
+        'Practical AI-for-developers training: AI-native workflows, RAG systems on real data, and LLM-based agents. Capstone: an LLM-based final project.',
       highlights: [
-        'AI-Native Development (Cursor, Claude Code, Codex)',
-        'Advanced Prompt Engineering',
+        'AI-Native Development',
         'RAG Pipelines & Vector DBs',
-        'AI Agents & Automations (LangGraph, n8n)',
-        'MCP'
+        'AI Agents & Automations',
+        'MCP',
       ],
       links: [
         { label: 'Course Page', url: 'https://tech-troop.co.il/gen-ai/' }
@@ -61,13 +61,13 @@ const Experience: React.FC = () => {
       company: 'Wix & Milumentor',
       period: '2/2026 – 5/2026',
       location: 'Wix Campus, Tel Aviv',
-      description: 'Selective training program by Wix in collaboration with Milumentor, helping reservists bridge the gap between academic theory and industry reality. Hands-on sprints in small mentor-led squads at the Wix Campus. Built and shipped real projects.',
+      description:
+        'Selective Wix & Milumentor program for reservists: mentor-led sprints at the Wix Campus. Built and shipped real projects bridging academic theory and industry practice.',
       highlights: [
         'React Component Architecture',
         'Async JS & API Integration',
-        'State Management (Hooks/Context)',
         'CI/CD & Deployment',
-        'LLM Integration (LangChain, Claude API)'
+        'LLM Integration',
       ],
       links: [
         { label: 'Weather App Project', url: 'https://github.com/Amit-Malka/Weather-App' },
@@ -80,14 +80,13 @@ const Experience: React.FC = () => {
       company: 'Ben-Gurion University & The Institute',
       period: '6/2025 – 9/2025',
       location: 'Israel',
-      description: 'From LLM fundamentals through production-ready RAG and agent systems. Covered transformer architecture and prompt engineering, built retrieval pipelines with vector databases and embeddings, designed Python agents with memory and tool use via MCP, and advanced workflows including multimodal input, hybrid retrieval, and evaluation metrics.',
+      description:
+        'LLM fundamentals through production RAG and agent systems. Built retrieval pipelines, Python agents with MCP tool use, and hybrid retrieval with evaluation metrics.',
       highlights: [
-        'LLM\'s',
-        'RAG Pipelines & Vector Databases',
+        'LLMs',
+        'RAG Pipelines',
         'MCP Protocol',
-        'AI Agent Development (Python)',
-        'Multimodal & Hybrid Retrieval',
-        'Agent Evaluation & DSPy'
+        'AI Agent Development',
       ],
       links: [
         { label: 'Financial RAG Project', url: 'https://github.com/Amit-Malka/Financial-Hybrid-RAG-System' }
@@ -99,12 +98,13 @@ const Experience: React.FC = () => {
       company: 'Tel Hai College',
       period: '10/2020 – 10/2023',
       location: 'Israel',
-      description: 'GPA: 85. Combined curriculum of biological sciences with specialized data analysis coursework.',
+      description:
+        'GPA: 85. Combined biological sciences with specialized data analysis coursework.',
       highlights: [
-        'Statistics & Programming for Data Analysis',
+        'Statistics & Data Analysis',
         'Computational Biology',
-        'Advanced Python Programming',
-        'Bioinformatics Tools'
+        'Advanced Python',
+        'Bioinformatics Tools',
       ]
     }
   ];
