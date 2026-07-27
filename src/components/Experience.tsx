@@ -24,7 +24,7 @@ const Experience: React.FC = () => {
       type: 'work',
       title: 'AI Builder',
       company: 'DIT Technologies',
-      period: '8/2026 – Present',
+      period: '8/2026 - Present',
       location: 'Israel',
       description:
         'Joining DIT Technologies, an engineering and technology consulting firm specializing in smart infrastructure and critical systems. Building AI solutions that support complex, high-stakes technical environments.',
@@ -41,9 +41,10 @@ const Experience: React.FC = () => {
       type: 'education',
       title: 'MiluimAI - AI for Developers',
       company: 'TechTroop',
-      period: '5/2026 – 7/2026',
+      period: '5/2026 - 7/2026',
       location: 'Israel',
-      description: 'Practical training for developers in the AI era: AI-Native development workflows, working effectively with language models, and building LLM-based systems. Covers RAG systems connected to real data sources, agent and automation development, and modern AI system architecture, culminating in an LLM-based final project.',
+      description:
+        'Practical training for developers in the AI era: AI-Native development workflows, working effectively with language models, and building LLM-based systems. Covers RAG systems connected to real data sources, agent and automation development, and modern AI system architecture, culminating in an LLM-based final project.',
       highlights: [
         'AI-Native Development (Cursor, Claude Code, Codex)',
         'Advanced Prompt Engineering',
@@ -59,9 +60,10 @@ const Experience: React.FC = () => {
       type: 'education',
       title: 'Wix Jumpstart - Reservists Tech Training Program',
       company: 'Wix & Milumentor',
-      period: '2/2026 – 5/2026',
+      period: '2/2026 - 5/2026',
       location: 'Wix Campus, Tel Aviv',
-      description: 'Selective training program by Wix in collaboration with Milumentor, helping reservists bridge the gap between academic theory and industry reality. Hands-on sprints in small mentor-led squads at the Wix Campus. Built and shipped real projects.',
+      description:
+        'Selective training program by Wix in collaboration with Milumentor, helping reservists bridge the gap between academic theory and industry reality. Hands-on sprints in small mentor-led squads at the Wix Campus. Built and shipped real projects.',
       highlights: [
         'React Component Architecture',
         'Async JS & API Integration',
@@ -78,11 +80,12 @@ const Experience: React.FC = () => {
       type: 'education',
       title: 'AI Development Course',
       company: 'Ben-Gurion University & The Institute',
-      period: '6/2025 – 9/2025',
+      period: '6/2025 - 9/2025',
       location: 'Israel',
-      description: 'From LLM fundamentals through production-ready RAG and agent systems. Covered transformer architecture and prompt engineering, built retrieval pipelines with vector databases and embeddings, designed Python agents with memory and tool use via MCP, and advanced workflows including multimodal input, hybrid retrieval, and evaluation metrics.',
+      description:
+        'From LLM fundamentals through production-ready RAG and agent systems. Covered transformer architecture and prompt engineering, built retrieval pipelines with vector databases and embeddings, designed Python agents with memory and tool use via MCP, and advanced workflows including multimodal input, hybrid retrieval, and evaluation metrics.',
       highlights: [
-        'LLM\'s',
+        "LLM's",
         'RAG Pipelines & Vector Databases',
         'MCP Protocol',
         'AI Agent Development (Python)',
@@ -97,7 +100,7 @@ const Experience: React.FC = () => {
       type: 'education',
       title: 'Bachelor of Biotechnology - Bio Data',
       company: 'Tel Hai College',
-      period: '10/2020 – 10/2023',
+      period: '10/2020 - 10/2023',
       location: 'Israel',
       description: 'GPA: 85. Combined curriculum of biological sciences with specialized data analysis coursework.',
       highlights: [
@@ -105,20 +108,6 @@ const Experience: React.FC = () => {
         'Computational Biology',
         'Advanced Python Programming',
         'Bioinformatics Tools'
-      ]
-    },
-    {
-      type: 'work',
-      title: 'Lab Technician & Shift Manager',
-      company: 'MyHeritage',
-      period: '5/2020 – 10/2021',
-      location: 'Israel',
-      description: 'Collaborated on MVP deployment of critical laboratory infrastructure and optimized throughput by identifying bottlenecks.',
-      highlights: [
-        'Laboratory infrastructure deployment',
-        'Workflow optimization',
-        'Cross-functional team leadership',
-        'Scale-up operations management'
       ]
     }
   ];
@@ -136,7 +125,7 @@ const Experience: React.FC = () => {
         <motion.div className="mb-12" {...riseIn}>
           <h2 className="font-display text-4xl lg:text-5xl text-ink mb-4">Experience & Education</h2>
           <p className="text-lg text-muted max-w-2xl">
-            My journey through AI development, research, and professional experience
+            My path through AI development, training, and education
           </p>
         </motion.div>
 

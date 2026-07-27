@@ -83,7 +83,7 @@ const Skills: React.FC = () => {
         <motion.div className="mb-12" {...riseIn}>
           <h2 className="font-display text-4xl lg:text-5xl text-ink mb-4">Skills & Technologies</h2>
           <p className="text-lg text-muted max-w-2xl">
-            Comprehensive expertise in AI, development tools, and professional competencies
+            Expertise across AI, development tools, and professional competencies
           </p>
         </motion.div>
 
