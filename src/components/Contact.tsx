@@ -26,11 +26,37 @@ const Contact: React.FC = () => {
     }));
   };
 
+  const isValidEmail = (email: string) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim());
+
+  const getValidationError = () => {
+    if (!formData.name.trim()) return 'Please enter your name.';
+    if (!formData.email.trim()) return 'Please enter your email.';
+    if (!isValidEmail(formData.email)) return 'Please enter a valid email address.';
+    if (!formData.subject.trim()) return 'Please enter a subject.';
+    if (!formData.message.trim()) return 'Please enter a message.';
+    return null;
+  };
+
+  const isFieldInvalid = (field: keyof typeof formData) => {
+    if (submitStatus !== 'error') return false;
+    const value = formData[field].trim();
+    if (field === 'email') return !value || !isValidEmail(formData.email);
+    return !value;
+  };
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setIsSubmitting(true);
     setSubmitStatus('idle');
     setSubmitError('');
+
+    const validationError = getValidationError();
+    if (validationError) {
+      setSubmitError(validationError);
+      setSubmitStatus('error');
+      return;
+    }
+
+    setIsSubmitting(true);
 
     try {
       const response = await fetch('https://formspree.io/f/mvgggrzo', {
@@ -103,7 +129,7 @@ const Contact: React.FC = () => {
             viewport={{ once: true }}
             transition={{ duration: prefersReducedMotion ? 0 : 0.5, delay: prefersReducedMotion ? 0 : 0.1 }}
           >
-            <form onSubmit={handleSubmit} className="space-y-5">
+            <form onSubmit={handleSubmit} noValidate className="space-y-5">
               <div>
                 <label htmlFor="name" className="block text-sm font-medium text-ink mb-2">
                   Name
@@ -117,6 +143,8 @@ const Contact: React.FC = () => {
                   required
                   placeholder="Your full name"
                   className={inputClasses}
+                  aria-invalid={isFieldInvalid('name') ? true : undefined}
+                  aria-describedby={submitStatus === 'error' ? 'form-status-error' : undefined}
                 />
               </div>
 
@@ -133,6 +161,8 @@ const Contact: React.FC = () => {
                   required
                   placeholder="your.email@example.com"
                   className={inputClasses}
+                  aria-invalid={isFieldInvalid('email') ? true : undefined}
+                  aria-describedby={submitStatus === 'error' ? 'form-status-error' : undefined}
                 />
               </div>
 
@@ -149,6 +179,8 @@ const Contact: React.FC = () => {
                   required
                   placeholder="What's this about?"
                   className={inputClasses}
+                  aria-invalid={isFieldInvalid('subject') ? true : undefined}
+                  aria-describedby={submitStatus === 'error' ? 'form-status-error' : undefined}
                 />
               </div>
 
@@ -165,6 +197,8 @@ const Contact: React.FC = () => {
                   rows={6}
                   placeholder="Tell me about your project or just say hello..."
                   className={`${inputClasses} resize-vertical`}
+                  aria-invalid={isFieldInvalid('message') ? true : undefined}
+                  aria-describedby={submitStatus === 'error' ? 'form-status-error' : undefined}
                 />
               </div>
 
@@ -186,16 +220,18 @@ const Contact: React.FC = () => {
                 )}
               </button>
 
-              {submitStatus === 'success' && (
-                <p className="text-accent text-sm text-center font-medium">
-                  Message sent! I'll get back to you soon.
-                </p>
-              )}
-              {submitStatus === 'error' && (
-                <p className="text-sm text-center font-medium text-danger">
-                  {submitError}
-                </p>
-              )}
+              <div role="status" aria-live="polite" className="min-h-[1.25rem]">
+                {submitStatus === 'success' && (
+                  <p className="text-accent text-sm text-center font-medium">
+                    Message sent! I'll get back to you soon.
+                  </p>
+                )}
+                {submitStatus === 'error' && (
+                  <p id="form-status-error" className="text-sm text-center font-medium text-danger">
+                    {submitError}
+                  </p>
+                )}
+              </div>
             </form>
           </motion.div>
 
