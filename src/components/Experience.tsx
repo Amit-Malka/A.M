@@ -2,6 +2,10 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { MapPin, ExternalLink, Github } from 'lucide-react';
 import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion';
+import CertificatePreview from './CertificatePreview';
+
+const MILUIMAI_CERT_PDF = `${process.env.PUBLIC_URL}/certificates/miluimai-techtroop.pdf`;
+const MILUIMAI_CERT_PREVIEW = `${process.env.PUBLIC_URL}/certificates/miluimai-techtroop-preview.webp`;
 
 const Experience: React.FC = () => {
   const prefersReducedMotion = usePrefersReducedMotion();
@@ -162,7 +166,7 @@ const Experience: React.FC = () => {
                 </ul>
 
                 {experience.links && (
-                  <div className="flex flex-wrap gap-4">
+                  <div className="flex flex-wrap items-center gap-4">
                     {experience.links.map((link) => (
                       <a
                         key={link.label}
@@ -175,6 +179,9 @@ const Experience: React.FC = () => {
                         {link.label}
                       </a>
                     ))}
+                    {experience.title === 'MiluimAI - AI for Developers' && (
+                      <CertificatePreview pdfHref={MILUIMAI_CERT_PDF} previewSrc={MILUIMAI_CERT_PREVIEW} />
+                    )}
                   </div>
                 )}
               </div>
