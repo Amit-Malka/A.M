@@ -90,7 +90,7 @@ const Contact: React.FC = () => {
         <motion.div className="mb-12" {...riseIn}>
           <h2 className="font-display text-4xl lg:text-5xl text-ink mb-4">Get In Touch</h2>
           <p className="text-lg text-muted max-w-2xl leading-relaxed">
-            Ready to start your project? Drop me a message and let's create something amazing together.
+            Open to conversations about AI work, collaboration, and interesting problems.
           </p>
         </motion.div>
 
@@ -210,8 +210,7 @@ const Contact: React.FC = () => {
             <div>
               <h3 className="font-display text-2xl text-ink mb-3">Let's Connect</h3>
               <p className="text-muted leading-relaxed">
-                I'm always excited to discuss new opportunities, collaborate on interesting projects,
-                or simply chat about the latest developments in AI and data science.
+                Happy to connect about AI development, data systems, or opportunities where thoughtful engineering matters.
               </p>
             </div>
 
