@@ -33,7 +33,6 @@ const Header: React.FC = () => {
     { label: 'Skills', id: 'skills' },
     { label: 'Experience', id: 'experience' },
     { label: 'Projects', id: 'projects' },
-    { label: 'Work With Me', id: 'work-with-me' },
     { label: 'Contact', id: 'contact' },
   ];
 
