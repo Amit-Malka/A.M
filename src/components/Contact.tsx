@@ -20,6 +20,10 @@ const Contact: React.FC = () => {
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     const { name, value } = e.target;
+    if (submitStatus === 'error') {
+      setSubmitStatus('idle');
+      setSubmitError('');
+    }
     setFormData(prev => ({
       ...prev,
       [name]: value
@@ -108,7 +112,7 @@ const Contact: React.FC = () => {
     transition: { duration: prefersReducedMotion ? 0 : 0.6 },
   };
 
-  const inputClasses = 'w-full px-4 py-3 bg-surface border border-line text-ink placeholder:text-muted focus:outline-none focus:border-accent transition-colors';
+  const inputClasses = 'w-full px-4 py-3 bg-surface border border-line text-ink placeholder:text-muted focus:border-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-bg transition-colors';
 
   return (
     <section id="contact" className="relative scroll-mt-24 bg-bg py-20">
@@ -144,7 +148,7 @@ const Contact: React.FC = () => {
                   placeholder="Your full name"
                   className={inputClasses}
                   aria-invalid={isFieldInvalid('name') ? true : undefined}
-                  aria-describedby={submitStatus === 'error' ? 'form-status-error' : undefined}
+                  aria-describedby={isFieldInvalid('name') ? 'form-status-error' : undefined}
                 />
               </div>
 
@@ -162,7 +166,7 @@ const Contact: React.FC = () => {
                   placeholder="your.email@example.com"
                   className={inputClasses}
                   aria-invalid={isFieldInvalid('email') ? true : undefined}
-                  aria-describedby={submitStatus === 'error' ? 'form-status-error' : undefined}
+                  aria-describedby={isFieldInvalid('email') ? 'form-status-error' : undefined}
                 />
               </div>
 
@@ -180,7 +184,7 @@ const Contact: React.FC = () => {
                   placeholder="What's this about?"
                   className={inputClasses}
                   aria-invalid={isFieldInvalid('subject') ? true : undefined}
-                  aria-describedby={submitStatus === 'error' ? 'form-status-error' : undefined}
+                  aria-describedby={isFieldInvalid('subject') ? 'form-status-error' : undefined}
                 />
               </div>
 
@@ -198,7 +202,7 @@ const Contact: React.FC = () => {
                   placeholder="Tell me about your project or just say hello..."
                   className={`${inputClasses} resize-vertical`}
                   aria-invalid={isFieldInvalid('message') ? true : undefined}
-                  aria-describedby={submitStatus === 'error' ? 'form-status-error' : undefined}
+                  aria-describedby={isFieldInvalid('message') ? 'form-status-error' : undefined}
                 />
               </div>
 
