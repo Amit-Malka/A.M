@@ -51,8 +51,7 @@ const About: React.FC = () => {
               I enjoy designing sophisticated solutions: multi-modal systems that understand text, tables, and charts, and hybrid retrieval that combines vector search (ChromaDB) with graph databases (Neo4j).
             </p>
             <p className="text-lg text-muted leading-relaxed">
-              <span className="text-ink font-medium">{/* TODO(Amit): replace "Recently" with the date of the Soroka Hospital hackathon */}
-              <span aria-hidden="true">🏆</span> Recently, I secured 2nd place at the Soroka Hospital hackathon with ResiPlanAI</span>
+              <span className="text-ink font-medium"><span aria-hidden="true">🏆</span> Recently, I secured 2nd place at the Soroka Hospital hackathon with ResiPlanAI</span>
               {' '}
               - an AI-powered residency planning platform that revolutionizes medical training schedules.
             </p>
