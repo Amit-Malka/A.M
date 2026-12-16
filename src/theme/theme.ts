@@ -7,6 +7,8 @@ export function getSystemTheme(): Theme {
 }
 
 export function readStoredTheme(): Theme | null {
+  // localStorage is unavailable during the build-time prerender (Node).
+  if (typeof localStorage === 'undefined') return null;
   const value = localStorage.getItem(THEME_STORAGE_KEY);
   return value === 'light' || value === 'dark' ? value : null;
 }

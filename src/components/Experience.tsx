@@ -16,8 +16,9 @@ const Experience: React.FC = () => {
     company: string;
     period: string;
     location: string;
-    description: string;
+    description?: string;
     highlights: string[];
+    bullets?: string[];
     links?: Array<{ label: string; url: string }>;
   }> = [
     {
@@ -26,12 +27,14 @@ const Experience: React.FC = () => {
       company: 'DIT Technologies',
       period: '8/2026 - Present',
       location: 'Israel',
-      description:
-        'Joining DIT Technologies, an engineering and technology consulting firm specializing in smart infrastructure and critical systems. Building AI solutions that support complex, high-stakes technical environments.',
-      highlights: [
-        'Applied AI',
-        'LLM Integration',
-        'Intelligent Systems',
+      highlights: [],
+      bullets: [
+        'Lead the company-wide rollout of Claude: account administration, usage analytics, and internal training.',
+        'Built an MCP server that lets Claude work inside Autodesk Revit (C#), hardened for safe use by the modeling team: limited tool set, file-path restrictions, approval for destructive actions, CI-built releases.',
+        'Built and shipped internal web apps on Vercel, including a field-operations app and a reporting app.',
+        "Building an AI work platform for project managers that pulls project status and open tasks from the company's work-management system and checks meeting summaries against transcripts.",
+        'Built internal Claude skills (document branding, drawing take-off counts, BOQ comparison tables, single-line diagrams).',
+        'Built an organizational knowledge base that maps company processes into a structured, AI-readable wiki.',
       ],
       links: [
         { label: 'Company Site', url: 'https://dit.co.il/' }
@@ -39,7 +42,7 @@ const Experience: React.FC = () => {
     },
     {
       type: 'education',
-      title: 'MiluimAI - AI for Developers',
+      title: 'AI Academy - AI for Software Developers, Advanced Track (July 2026)',
       company: 'TechTroop',
       period: '5/2026 - 7/2026',
       location: 'Israel',
@@ -158,8 +161,19 @@ const Experience: React.FC = () => {
                   {experience.location}
                 </div>
 
-                <p className="text-muted leading-relaxed mb-4">{experience.description}</p>
+                {experience.description && (
+                  <p className="text-muted leading-relaxed mb-4">{experience.description}</p>
+                )}
 
+                {experience.bullets && (
+                  <ul className="list-disc pl-5 space-y-2 text-muted leading-relaxed mb-4 marker:text-accent">
+                    {experience.bullets.map((bullet) => (
+                      <li key={bullet}>{bullet}</li>
+                    ))}
+                  </ul>
+                )}
+
+                {experience.highlights.length > 0 && (
                 <ul className="flex flex-wrap gap-2 mb-4">
                   {experience.highlights.map((highlight) => (
                     <li
@@ -170,6 +184,7 @@ const Experience: React.FC = () => {
                     </li>
                   ))}
                 </ul>
+                )}
 
                 {experience.links && (
                   <div className="flex flex-wrap items-center gap-4">
@@ -185,7 +200,7 @@ const Experience: React.FC = () => {
                         {link.label}
                       </a>
                     ))}
-                    {experience.title === 'MiluimAI - AI for Developers' && (
+                    {experience.title === 'AI Academy - AI for Software Developers, Advanced Track (July 2026)' && (
                       <CertificatePreview pdfHref={MILUIMAI_CERT_PDF} previewSrc={MILUIMAI_CERT_PREVIEW} />
                     )}
                   </div>

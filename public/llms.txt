@@ -1,0 +1,25 @@
+# Amit Malka
+
+> AI Builder & Transformation Lead. I lead AI adoption at an engineering consultancy that plans critical infrastructure (data centers, security, communications, multimedia). As the sole engineer driving AI development end to end, I turn business requirements into working AI solutions, from design to production and maintenance.
+
+Website: https://amit-malka.vercel.app/
+
+## Current role
+
+- AI Builder, DIT Technologies (Aug 2026 to present)
+  - Lead the company-wide rollout of Claude: account administration, usage analytics, and internal training.
+  - Built an MCP server that lets Claude work inside Autodesk Revit (C#), hardened for safe use by the modeling team: limited tool set, file-path restrictions, approval for destructive actions, CI-built releases.
+  - Built and shipped internal web apps on Vercel, including a field-operations app and a reporting app.
+  - Building an AI work platform for project managers that pulls project status and open tasks from the company's work-management system and checks meeting summaries against transcripts.
+  - Built internal Claude skills (document branding, drawing take-off counts, BOQ comparison tables, single-line diagrams).
+  - Built an organizational knowledge base that maps company processes into a structured, AI-readable wiki.
+
+## Skills
+
+Python, C#, Large Language Models, RAG Systems, AI Agents, TypeScript, JavaScript, SQL, R, Statistical Analysis, MCP servers, Claude Code, Claude skills, TDD, Vercel, Next/React deployment, React, Git, Prompt Engineering, Vector Databases, AI adoption and change management, prompt and agent design for non-developer users.
+
+## Links
+
+- [Portfolio](https://amit-malka.vercel.app/)
+- [LinkedIn](https://linkedin.com/in/--amitmalka--)
+- [GitHub](https://github.com/Amit-Malka)
