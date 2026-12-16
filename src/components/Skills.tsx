@@ -17,6 +17,8 @@ const Skills: React.FC = () => {
         { name: 'Pandas', icon: '🐼' },
         { name: 'JavaScript', icon: '⚡' },
         { name: 'TypeScript', icon: '📘' },
+        { name: 'C#', icon: '🔷' },
+        { name: 'TDD', icon: '✅' },
         { name: 'Statistical Analysis', icon: '📊' },
         { name: 'AI Agents', icon: '🧠' },
         { name: 'R', icon: '📈' },
@@ -33,6 +35,10 @@ const Skills: React.FC = () => {
         { name: 'Neo4j', icon: '🕸️' },
         { name: 'Cursor', icon: '🎯' },
         { name: 'Claude Code', icon: '🤖' },
+        { name: 'Claude skills', icon: '🧩' },
+        { name: 'MCP servers', icon: '🔌' },
+        { name: 'Vercel', icon: '▲' },
+        { name: 'Next/React deployment', icon: '🚀' },
         { name: 'React', icon: '⚛️' },
         { name: 'Git', icon: '🔗' },
         { name: 'Prompt Engineering', icon: '💭' },
@@ -48,7 +54,9 @@ const Skills: React.FC = () => {
         { name: 'Fast Learning', icon: '🚀' },
         { name: 'Adaptability', icon: '🔄' },
         { name: 'Leadership', icon: '👑' },
-        { name: 'Communication', icon: '💬' }
+        { name: 'Communication', icon: '💬' },
+        { name: 'AI adoption and change management', icon: '🧭' },
+        { name: 'Prompt and agent design for non-developer users', icon: '🗣️' }
       ]
     }
   ];

@@ -58,14 +58,14 @@ const Hero: React.FC = () => {
             className="text-2xl lg:text-3xl font-light text-accent"
             {...fadeIn(0.4)}
           >
-            AI Developer & Data Analyst
+            AI Builder &amp; Transformation Lead
           </motion.h2>
 
           <motion.p
             className="text-lg lg:text-xl text-muted max-w-2xl leading-relaxed mx-auto lg:mx-0"
             {...fadeIn(0.6)}
           >
-            Transforming complex data into intelligent systems. Specialized in LLM's, RAG systems, and AI agent development with a strong foundation in statistical analysis.
+            I lead AI adoption at an engineering consultancy that plans critical infrastructure (data centers, security, communications, multimedia). As the sole engineer driving AI development end to end, I turn business requirements into working AI solutions, from design to production and maintenance.
           </motion.p>
 
           <motion.div
