@@ -7,12 +7,12 @@ Website: https://amit-malka.vercel.app/
 ## Current role
 
 - AI Builder, DIT Technologies (Aug 2026 to present)
-  - Lead the company-wide rollout of Claude: account administration, usage analytics, and internal training.
-  - Built an MCP server that lets Claude work inside Autodesk Revit (C#), hardened for safe use by the modeling team: limited tool set, file-path restrictions, approval for destructive actions, CI-built releases.
-  - Built and shipped internal web apps on Vercel, including a field-operations app and a reporting app.
-  - Building an AI work platform for project managers that pulls project status and open tasks from the company's work-management system and checks meeting summaries against transcripts.
-  - Built internal Claude skills (document branding, drawing take-off counts, BOQ comparison tables, single-line diagrams).
-  - Built an organizational knowledge base that maps company processes into a structured, AI-readable wiki.
+  - Lead company-wide AI adoption: tool administration, usage analytics, and internal training.
+  - Built MCP servers for third-party software that had no MCP of its own.
+  - Built and shipped internal web apps.
+  - Building an AI work platform for project managers.
+  - Built internal Claude skills that automate engineering and documentation workflows.
+  - Built an AI-readable organizational knowledge base.
 
 ## Skills
 
